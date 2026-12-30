@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PagaLume.Api/PagaLume.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PagaLume.UnitTests/PagaLume.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Test results and coverage
+TestResults/
+*.trx
+coverage*.xml
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Logs
+*.log
+
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+*.pem
+*.key
+*.pfx
+
+# Operating system
+.DS_Store
+Thumbs.db
