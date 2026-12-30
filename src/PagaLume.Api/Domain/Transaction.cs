@@ -2,7 +2,7 @@ namespace PagaLume.Api.Domain;
 
 public sealed class Transaction : TimestampedEntity
 {
-    public TransactionType Type { get; }
+    public TransactionType Type { get; private init; }
 
     private readonly List<Entry> _entries = [];
     public IReadOnlyList<Entry> Entries => _entries.AsReadOnly();

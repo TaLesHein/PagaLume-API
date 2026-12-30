@@ -2,8 +2,8 @@ namespace PagaLume.Api.Domain;
 
 public sealed class Account : TimestampedEntity
 {
-    public Guid? UserId { get; }
-    public AccountType Type { get; }
+    public Guid? UserId { get; private init; }
+    public AccountType Type { get; private init; }
     public long Balance { get; private set; }
 
     private Account(Guid? userId, AccountType type, DateTimeOffset createdAt) : base(createdAt)
